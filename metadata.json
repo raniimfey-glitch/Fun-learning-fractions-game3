@@ -1,0 +1,6 @@
+{
+  "name": "التّعلّم الممتع — معمل الكسور التفاعلي",
+  "description": "مختبر ولعبة تفاعلية باللغة العربية لتعلّم الكسور، المقارنة، والتكافؤ باستخدام أشكال بصرية قابلة للتحكم، من إعداد سميرة عبد الصدوق (رنيم فاي).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
