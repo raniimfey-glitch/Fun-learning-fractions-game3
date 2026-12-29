@@ -22,6 +22,7 @@ import {
 import { STAGES, STARS_STORAGE_KEY, shuffle, type Stage } from './data/questions';
 import { FractionShape } from './components/FractionShape';
 import { FractionText } from './components/FractionDisplay';
+import { VisitorCounter } from './components/VisitorCounter';
 import {
   cancelSpeech,
   loadSoundPref,
@@ -443,9 +444,10 @@ export default function App() {
           )}
         </main>
 
-        {/* Quiet Copyright Footer */}
-        <footer className="text-center text-xs md:text-sm text-ink-muted mt-5">
-          التعلم الممتع — سميرة عبد الصّدوق — جميع الحقوق محفوظة © 2026
+        {/* Quiet Copyright Footer & Visitor Counter */}
+        <footer className="text-center text-xs md:text-sm text-ink-muted mt-5 space-y-1">
+          <p>التعلم الممتع — سميرة عبد الصّدوق — جميع الحقوق محفوظة © 2026</p>
+          <VisitorCounter />
         </footer>
       </div>
     </div>

@@ -1,0 +1,29 @@
+{
+  "entities": {
+    "VisitorCounter": {
+      "title": "VisitorCounter",
+      "description": "Stores the persistent total number of visitor sessions for the interactive fractions learning app.",
+      "type": "object",
+      "properties": {
+        "count": {
+          "type": "integer",
+          "description": "Monotonically increasing total visitor session count (starts at 1 and increments by exactly 1 per update)."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last visitor count increment."
+        }
+      },
+      "required": ["count", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/metrics/{metricId}": {
+      "schema": {
+        "$ref": "#/entities/VisitorCounter"
+      },
+      "description": "Single public aggregate counter document at /metrics/visitors storing only total visit count and server timestamp (no PII)."
+    }
+  }
+}
